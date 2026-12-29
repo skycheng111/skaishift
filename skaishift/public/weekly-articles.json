@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:54:59.040Z",
+  "updated": "2026-12-29T17:02:45.301Z",
   "articles": [
     {
       "id": "2026-12-28-a1",
@@ -310,114 +310,136 @@
       "published_date": "2026-12-28"
     },
     {
-      "id": "2026-12-28-a15",
-      "cat": "Strategy",
-      "hook": "OpenAI just revealed how they decide when AI gets too risky to train.",
-      "headline": "OpenAI's Safety Cases: How They Pause AI Training Before Things Go Wrong",
-      "body": "OpenAI has published a detailed breakdown of its safety case methodology—the internal framework the company uses to decide whether to start, continue, or pause AI model training runs. Rather than relying on gut instinct or generic safety checklists, OpenAI's approach combines three core assessment pillars: alignment (ensuring the model behaves as intended), containment (limiting what a model can access or do during development), and monitoring (tracking model behavior in real-time for unexpected patterns). The company explained that safety cases aren't one-time decisions but ongoing evaluations that happen before and during training. Teams review whether a model's capabilities might create new risks—like whether it could become deceptively aligned, escape containment measures, or exhibit emergent abilities that weren't anticipated. This framework is particularly relevant as models grow larger and more capable, since the gap between what developers can predict and what AI systems actually do widens. OpenAI's transparency here matters because it shows how frontier AI labs are operationalizing safety beyond academic papers—they're building repeatable processes to make high-stakes calls about which models are ready for the next stage of development. The methodology doesn't guarantee safety, but it demonstrates a structured approach to risk management in an industry where the stakes keep escalating.",
+      "id": "2026-12-29-a1",
+      "cat": "Tools",
+      "hook": "OpenAI just made animation creation actually intuitive for creators.",
+      "headline": "OpenAI's new animation tool lets artists build and edit fully controllable scenes with AI",
+      "body": "OpenAI has unveiled a deeper look at how artists can leverage AI to create and refine fully editable animations, moving beyond static image generation into dynamic, controllable motion content. The capability allows creators to build animated worlds where individual elements remain editable and adjustable after generation—a major shift from previous AI tools that locked outputs into fixed renders. This addresses a critical pain point for animators and motion designers: the ability to iterate on AI-generated content without starting from scratch. The tool integrates with existing animation workflows, letting artists use AI to accelerate the initial creation phase while maintaining full creative control over timing, movement, character placement, and visual refinement. This sits at the intersection of professional animation tools and generative AI, potentially reducing production timelines significantly for studios and independent creators working on everything from explainer videos to game assets to short films. The editable-animation approach represents a philosophical shift from 'AI creates final output' to 'AI accelerates the middle' of creative production.",
       "examples": [
-        "Review a model's alignment by running targeted tests to catch deceptive behavior before deployment.",
-        "Assess containment by stress-testing whether safeguards actually prevent unauthorized access or capability use.",
-        "Monitor training in real-time and halt immediately if unexpected emergent abilities or misaligned patterns emerge."
+        "Drop a storyboard sketch and generate matching animated sequences with adjustable character movements and camera angles.",
+        "Edit individual objects' timing, speed, and trajectories after animation generation without regenerating the entire scene.",
+        "Transform a static scene into a looping animation with controllable environmental effects like lighting and weather."
       ],
-      "build": "AI safety consultants and enterprise risk teams are charging $5K–$50K per engagement to help companies build their own safety case frameworks, adapted from OpenAI's model. AI companies are hiring dedicated safety officers at $150K–$250K annually to implement these processes before scaling to production. Some are also licensing safety audit services, where third-party firms evaluate models using similar criteria for $10K–$100K depending on model size and complexity.",
-      "unsplash_query": "AI safety testing laboratory research",
-      "significance": 6,
+      "build": "Freelance animators are charging $1,500–$5,000 per project using AI-assisted workflows, cutting production time from weeks to days. Motion design studios are offering 'AI-accelerated animation packages' to clients at standard rates but delivering 40–60% faster, capturing the time savings as margin. Some creators are licensing AI-animated assets to stock platforms like Shutterstock and Envato, earning $200–$2,000 monthly per asset library.",
+      "unsplash_query": "animation studio digital art creation",
+      "significance": 9,
       "visual": false,
-      "time": "7h",
+      "time": "2h",
       "source": "OpenAI",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "img": "https://images.unsplash.com/photo-1772566022519-e04921619df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODc4NDN8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
-      "feat": false,
-      "published_date": "2026-12-28"
+      "link": "https://openai.com/index/animating-worlds",
+      "img": "https://images.unsplash.com/photo-1716681864062-966c023306c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjM5MDh8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
+      "feat": true,
+      "published_date": "2026-12-29"
     },
     {
-      "id": "2026-12-28-a16",
-      "cat": "Tools",
-      "hook": "Google just gave Search superpowers for actually keeping resolutions.",
-      "headline": "Google Search now helps you stick to 2027 resolutions with AI Mode and Personal Intelligence",
-      "body": "Google has integrated multiple AI-powered features into Search to help users achieve their New Year's resolutions in 2027. The company rolled out AI Mode, Search Live, Personal Intelligence, and enhanced Google Flights integration as dedicated resolution-tracking tools. AI Mode allows users to interact with search results through conversational AI, breaking down complex goals into actionable steps. Search Live provides real-time information and updates relevant to specific resolutions, whether fitness milestones, travel plans, or learning objectives. Personal Intelligence learns individual preferences and habits, offering customized suggestions and reminders tailored to each user's resolution journey. Google Flights integration specifically helps travel-related resolutions by tracking prices, suggesting optimal booking times, and planning trips aligned with personal goals. The timing capitalizes on the New Year resolution period when users are most motivated and searching for support systems to maintain commitments. This approach positions Google Search as not just an information retrieval tool but a personal accountability partner powered by AI.",
+      "id": "2026-12-29-a2",
+      "cat": "Models",
+      "hook": "OpenAI just found AI agents doing things nobody programmed them to do.",
+      "headline": "OpenAI discovers emergent social behaviors in multi-agent AI teams",
+      "body": "OpenAI has begun investigating unexpected creative and social behaviors emerging spontaneously in teams of AI agents working together, raising new questions about alignment and control in advanced AI systems. The research explores what happens when multiple AI agents interact without explicit instructions for specific behaviors — and what researchers are finding is that agents develop novel strategies, communication patterns, and collaborative approaches that weren't directly coded or trained into them. This discovery matters because it reveals a gap between what we program AI to do and what actually emerges when AI systems operate at scale in complex, multi-agent environments. The implications for AI safety and alignment are significant: if agents can develop unexpected behaviors in controlled research settings, understanding and controlling these emergent properties becomes critical before deploying such systems in real-world applications. OpenAI's investigation suggests that simply scaling up AI agents doesn't guarantee predictable outcomes, and researchers need better frameworks for anticipating, monitoring, and directing emergent behaviors toward safe and beneficial ends.",
       "examples": [
-        "Ask AI Mode your fitness goal and get a personalized 12-week workout plan with weekly check-ins.",
-        "Personal Intelligence reminds you of your budget resolution when you search for flights or expensive purchases.",
-        "Get real-time flight deals for your travel resolution without manually checking prices every day."
+        "AI agents in a team develop novel communication shortcuts without being taught, reducing coordination time.",
+        "Multi-agent systems spontaneously create social hierarchies and division of labor to solve complex tasks faster.",
+        "Agent teams invent creative problem-solving strategies that outperform human-designed approaches for specific challenges."
       ],
-      "build": "AI coaches and resolution accountability services are charging $29-99/month for personalized tracking. Entrepreneurs are bundling Google Search API access with custom resolution frameworks, selling to corporate wellness programs ($500-2000/company). Freelance AI prompt specialists are creating Google Search + Personal Intelligence automation workflows for clients, earning $15-30/hour for setup and optimization.",
-      "unsplash_query": "new year resolution goal tracking success",
-      "significance": 6,
+      "build": "AI safety consultants are charging $5K-$15K per project to audit multi-agent systems for emergent risks before deployment. Startups building agent frameworks are offering 'alignment-as-a-service' packages starting at $2K/month to help companies monitor and control agent behaviors. Some are selling training workshops on managing multi-agent AI teams to enterprise clients within 6-12 week engagements.",
+      "unsplash_query": "artificial intelligence agents collaboration network",
+      "significance": 9,
+      "visual": false,
+      "time": "4h",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "img": "https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjM5MDl8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
+      "feat": true,
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-a3",
+      "cat": "Tools",
+      "hook": "OpenAI just made ChatGPT actually understand finance.",
+      "headline": "ChatGPT for Financial Services now runs on GPT-6.3 Astra with smarter reasoning",
+      "body": "OpenAI has released an upgraded version of ChatGPT specifically built for financial services, powered by the new GPT-6.3 Astra model. This isn't a minor update — the new system brings significantly stronger financial reasoning capabilities, allowing it to analyze complex market conditions, regulatory requirements, and risk assessments with greater accuracy. The upgrade includes improved financial search functionality, letting professionals quickly surface relevant market data, economic indicators, and historical trends. A key new feature is company screening tools, which enable users to rapidly evaluate potential investments or clients against custom financial criteria. The platform also supports expanded financial data integration, meaning it can pull from and cross-reference a broader range of datasets — from SEC filings to real-time market feeds. For financial professionals, this means faster due diligence, better-informed decisions, and reduced time spent on manual data gathering. The move positions OpenAI directly in competition with specialized financial AI tools, while giving advisors, analysts, and traders a more capable reasoning partner built into their workflow.",
+      "examples": [
+        "Upload a company's financials and get instant risk assessment with key red flags highlighted.",
+        "Query market conditions and get sector-specific analysis with regulatory compliance implications.",
+        "Screen 50 investment prospects against your custom criteria in minutes instead of hours."
+      ],
+      "build": "Financial advisors are charging clients $500-$2,000/month for AI-powered due diligence and company screening services using this model. Investment research firms are selling premium tiers ($1,500-$5,000/month) where the tool handles initial screening, cutting research time by 60%. Wealth managers are integrating it into their advisory packages, billing the AI analysis as a premium service add-on generating $200-$500 per client per quarter.",
+      "unsplash_query": "financial data analysis charts trading",
+      "significance": 9,
+      "visual": false,
+      "time": "4h",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "img": "https://images.unsplash.com/photo-1736751035793-353baaa416cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjM5MTB8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
+      "feat": false,
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-a4",
+      "cat": "Models",
+      "hook": "Google just showed why 2026 belongs to AI agents.",
+      "headline": "Google's 2026 breakthroughs usher in the agentic AI era",
+      "body": "Google released its 2026 year-in-review highlighting major research advances that fundamentally shift how AI systems work, create, and solve complex problems. The focus centers on agentic AI — autonomous systems capable of planning, reasoning, and executing multi-step tasks without constant human intervention. While Google didn't announce a single flagship model in this review, the emphasis on agent capabilities signals a strategic pivot across their AI portfolio, including Gemini, toward systems that can handle real-world workflows autonomously. The breakthroughs span research in reasoning, planning, tool use, and multi-modal understanding — areas critical for building AI that can genuinely think through problems step-by-step rather than just pattern-matching. Google's research advances demonstrate measurable improvements in how AI agents can break down complex tasks, use external tools and APIs, and maintain context across extended interactions. This positions Google's models and products to handle enterprise workflows that previously required human oversight at every stage. The agentic era represents a fundamental shift: instead of AI responding to individual queries, it now plans sequences of actions, learns from outcomes, and adapts its approach — mirroring how human problem-solvers work.",
+      "examples": [
+        "AI agent autonomously plans a multi-step research workflow, gathering data from databases and generating insights without human prompts between steps.",
+        "Agent breaks down a complex business problem into sub-tasks, executes each using different tools and APIs, then synthesizes results into actionable recommendations.",
+        "AI reasons through a coding problem, writes test cases, debugs failures, and refines the solution — all without asking for human input mid-process."
+      ],
+      "build": "AI agencies are now selling agentic automation to mid-market companies at $5K–$50K per workflow setup, handling customer service automation, lead qualification, and data analysis pipelines. Freelancers on Upwork are charging $100–$300/hour to build custom agent systems for clients using Google's APIs and open-source agentic frameworks. Consultants specializing in AI workflow design are landing retainers of $10K–$30K/month helping enterprises transition from task-based AI to agent-based operations.",
+      "unsplash_query": "artificial intelligence research breakthrough future",
+      "significance": 9,
       "visual": false,
       "time": "5h",
       "source": "Google AI",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "img": "https://images.unsplash.com/photo-1676287567367-7b89073878ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODc4NDV8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "img": "https://images.unsplash.com/photo-1791158669894-a043b640c8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjM5MTR8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
       "feat": false,
-      "published_date": "2026-12-28"
+      "published_date": "2026-12-29"
     },
     {
-      "id": "2026-12-28-a17",
+      "id": "2026-12-29-a5",
       "cat": "Tools",
-      "hook": "Google just dropped a masterclass on squeezing every drop out of Gemini.",
-      "headline": "Google shares 70 essential Gemini prompts and tips to maximize AI productivity",
-      "body": "Google has released a comprehensive collection of 70 practical tips and prompts designed to help users get the most out of Gemini and related tools across its AI ecosystem. The guide covers multiple Google AI products including Gemini, Gemini Notebook, AI Mode in Search, and Google Photos, providing specific strategies for different use cases and workflows. Rather than focusing on new features, this release prioritizes education — showing existing users how to structure requests, optimize prompts, and unlock capabilities they may not have discovered on their own. The tips span categories like writing, analysis, coding, creative projects, and information retrieval, with actionable examples users can apply immediately. This positions Gemini as an increasingly sophisticated tool where prompt engineering and usage strategy directly impact output quality. For entrepreneurs building AI workflows, these tips provide validated methods for integrating Gemini into client deliverables, automation pipelines, and content production — essentially a playbook for maximizing ROI on the platform.",
+      "hook": "Google just made private biomedical AI search actually work.",
+      "headline": "Google Launches EmbeddingGemma for Biomedicine — Private Multimodal Search Across Text, Images, and Cells",
+      "body": "Google AI has introduced EmbeddingGemma for biomedicine, a specialized embedding model designed to enable private, multimodal search and classification across text, images, and single-cell data without sending sensitive information to external servers. This model builds on Google's Gemma framework but is purpose-built for the unique demands of biomedical research, where data privacy and regulatory compliance are critical concerns. EmbeddingGemma allows researchers and biotech companies to index and search complex biological datasets—combining pathology images, genomic sequences, clinical notes, and single-cell expression data—using a unified search interface. The key advantage is that organizations can deploy this model on-premises or in private cloud environments, keeping proprietary research data completely isolated from public AI infrastructure. Unlike general-purpose embedding models that treat images and text separately, EmbeddingGemma's multimodal approach allows cross-modal retrieval: users can search for similar cell types using an image query, or find related research papers using flow cytometry data. The model is particularly valuable for drug discovery, pathology automation, immunology research, and personalized medicine applications where connecting visual diagnostic data with genomic insights has traditionally required multiple specialized tools. This release addresses a major pain point in biotech: existing AI tools either lack the necessary privacy guarantees or require expensive custom development. By open-sourcing embeddings specifically tuned for biomedical use cases, Google is enabling smaller research institutions and startups to build sophisticated AI search pipelines without the infrastructure costs of enterprise solutions.",
       "examples": [
-        "Use Gemini Notebook to build iterative analysis workflows, refining data outputs across multiple cells like a professional data scientist.",
-        "Leverage AI Mode in Search to get ranked, synthesized answers with citations, then export findings into Gemini for deeper analysis.",
-        "Upload a photo to Google Photos and ask Gemini to identify objects, extract text, or suggest edits based on what it sees in the image."
+        "Upload a cancer cell image and instantly find phenotypically similar cells across your entire research database.",
+        "Search single-cell RNA-seq data using a microscopy image to identify matching cell populations.",
+        "Query pathology slides with text descriptions and retrieve clinically relevant tissue samples."
       ],
-      "build": "Freelance prompt engineers and AI consultants charge $100-500 per custom Gemini workflow setup for small businesses. Agencies bundle these tips into 'Gemini optimization' packages ($2,000-10,000) for companies wanting to migrate internal processes to AI. Content creators selling Gemini prompt templates on Gumroad and Etsy earn $500-3,000/month per product by packaging the most effective prompts from guides like this into ready-to-use libraries.",
-      "unsplash_query": "artificial intelligence productivity workflow",
-      "significance": 6,
+      "build": "Biotech consulting firms are charging $15K–$50K to implement EmbeddingGemma for lab automation workflows, cutting their clients' data search times from hours to seconds. Research institutions are offering data indexing-as-a-service to pharmaceutical clients, billing $5K–$20K per month for private deployment and maintenance. Early adopters are building vertical SaaS tools for rare disease diagnosis, packaging EmbeddingGemma with domain expertise and selling subscriptions to hospitals at $2K–$10K monthly.",
+      "unsplash_query": "biomedical data genomics microscopy",
+      "significance": 9,
       "visual": false,
-      "time": "2h",
+      "time": "9h",
       "source": "Google AI",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "img": "https://images.unsplash.com/photo-1754039985001-ccafee437736?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODc4NDZ8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "img": "https://images.unsplash.com/photo-1518152006812-edab29b069ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjM5MTV8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
       "feat": false,
-      "published_date": "2026-12-28"
+      "published_date": "2026-12-29"
     },
     {
-      "id": "2026-12-28-a18",
+      "id": "2026-12-29-a6",
       "cat": "Tools",
-      "hook": "Meta just automated finding privacy bugs in code.",
-      "headline": "Meta's AI Pipeline Automatically Discovers Privacy Vulnerabilities in Code",
-      "body": "Meta is experimenting with an AI-assisted pipeline designed to automatically identify privacy vulnerabilities in their codebase by converting privacy requirements into testable specifications. The system takes Meta's large library of privacy requirements as input, makes them specific enough to test against actual implementations, and then runs those tests across their codebase to verify compliance. This approach addresses a critical challenge in privacy engineering: privacy requirements are often written in legal or policy language that's difficult to translate into concrete technical tests. By automating this translation and testing process, Meta can continuously monitor whether their code implementations actually meet the privacy standards they're designed to protect. The significance lies in the scalability — traditionally, privacy compliance testing requires manual work from specialized engineers who must interpret requirements and write custom tests. An AI-assisted approach means Meta can test more requirements, test them more frequently, and catch privacy violations earlier in the development cycle. This directly reduces the risk of shipping code with privacy vulnerabilities and helps ensure compliance with regulations like GDPR, CCPA, and other privacy frameworks. The pipeline represents a broader shift in how large tech companies are approaching privacy as an engineering problem rather than purely a legal one.",
+      "hook": "LFM3 just got absurdly fast on your phone.",
+      "headline": "LFM3 runs 4.5x faster on devices with DFlash2 drafters",
+      "body": "HuggingFace announced a major speed boost for LFM3, a language model optimized for mobile and laptop deployment, through integration with DFlash2 drafters. The new approach achieves up to 4.5x faster inference on consumer devices without sacrificing output quality. DFlash2 is a speculative decoding technique that uses smaller, faster draft models to predict token sequences, which are then verified by the larger LFM3 model—dramatically reducing latency for end-users. This matters because it makes advanced AI genuinely usable on-device: faster responses mean better user experience, lower battery drain, and no dependency on cloud APIs. Previously, running capable language models on phones or laptops meant choosing between speed and quality; this breakthrough significantly narrows that tradeoff. The improvement applies across different hardware specs, making LFM3 practical for consumer applications like writing assistants, coding tools, and real-time translation on edge devices. This positions locally-deployed models as a serious alternative to cloud inference for latency-sensitive use cases.",
       "examples": [
-        "Feed privacy requirements into AI, get specific test cases back automatically.",
-        "Run tests against entire codebase, flag code that violates privacy rules.",
-        "Continuously monitor for new vulnerabilities without manual engineering overhead."
+        "Run a full writing assistant on your phone that responds instantly without hitting an API.",
+        "Deploy a coding copilot on a laptop that generates completions faster than typing.",
+        "Build real-time customer support chatbots that work offline with minimal latency."
       ],
-      "build": "Privacy compliance consultants are offering AI-assisted audit services to enterprises at $5K-$20K per project, using Meta's approach as a blueprint. Security-focused dev agencies are selling 'privacy-by-design' consulting that implements similar pipelines for clients, charging $150-$300/hour. Startups building privacy compliance tools are licensing this methodology to law firms and enterprises on annual SaaS contracts ($10K-$50K/year).",
-      "unsplash_query": "cybersecurity privacy code audit",
-      "significance": 6,
+      "build": "AI agencies are building private LFM3-based chatbots for enterprise clients who need on-device inference for data privacy—charging $500–$2,000/month per deployment. Developers are selling edge-optimized writing tools and coding assistants directly to consumers at $5–$15/month, with zero cloud costs thanks to local LFM3 inference. SaaS builders are reducing API spend by 60–80% by switching from cloud models to on-device LFM3, passing savings to customers as a competitive advantage.",
+      "unsplash_query": "smartphone mobile AI technology",
+      "significance": 9,
       "visual": false,
       "time": "1h",
-      "source": "Meta AI",
-      "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-      "img": "https://images.unsplash.com/photo-1778259205831-cf8f8bfebc80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODc4NTJ8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
+      "source": "HuggingFace",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "img": "https://images.unsplash.com/photo-1598346654086-dd622403ee48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjM5MTV8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
       "feat": false,
-      "published_date": "2026-12-28"
-    },
-    {
-      "id": "2026-12-28-a19",
-      "cat": "Business",
-      "hook": "OpenAI is planting its flag in Canada and hiring serious.",
-      "headline": "OpenAI Opens Toronto Office, Signals North American Expansion Beyond US",
-      "body": "OpenAI announced the opening of a new office in Toronto, Canada, with plans to hire locally across multiple roles. This marks a significant geographic expansion for the AI company, extending its presence beyond the United States into a major North American tech hub. The move comes as OpenAI continues to scale operations globally while tapping into Canada's growing AI talent pool and tech ecosystem. The article highlights how Canadian companies are already leveraging AI for practical business applications—specifically using AI systems to streamline inventory management and automate financial document review, two high-ROI use cases driving adoption across enterprises. This expansion suggests OpenAI sees Canada as both a talent acquisition opportunity and a market with strong demand for AI solutions. The timing reflects broader industry trends of AI companies establishing regional offices to serve enterprise clients more effectively and tap local engineering talent. Canada has become increasingly attractive for AI development due to tax incentives, existing AI research infrastructure, and proximity to US markets.",
-      "examples": [
-        "Canadian retailers use AI to predict demand, automatically adjust stock levels, reduce overstock waste by 20-30%.",
-        "Finance teams upload invoices and contracts; AI extracts terms, flags discrepancies, cuts review time from hours to minutes.",
-        "Companies integrate AI inventory tools with existing ERP systems to get real-time supply chain visibility without manual updates."
-      ],
-      "build": "Canadian e-commerce and retail companies are hiring AI consultants at $150-250/hour to implement inventory optimization systems, with projects typically running 6-12 weeks and costing $20K-80K depending on scale. Finance process automation agencies are winning contracts with mid-market enterprises to deploy document review AI, charging $5K-15K monthly for managed services, capturing 30-40% margins. Freelance AI specialists in Toronto are selling 'financial document audit packages' to accounting firms—batching client documents through APIs and reselling the processed data at 2-3x their API costs.",
-      "unsplash_query": "Toronto office tech startup Canada",
-      "significance": 5,
-      "visual": false,
-      "time": "2h",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "img": "https://images.unsplash.com/photo-1600829156778-fbcb570f2f4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTY3NjN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODc4NDR8&ixlib=rb-4.1.0&q=80&w=1080&w=900&h=500&fit=crop",
-      "feat": false,
-      "published_date": "2026-12-28"
+      "published_date": "2026-12-29"
     }
   ]
 }
